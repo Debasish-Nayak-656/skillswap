@@ -1,6 +1,6 @@
 # SkillSwap — Peer-to-Peer Skill Exchange Platform
 
-SkillSwap is a full-stack web application where students can **teach and learn skills from each other for free** — no paid courses required. List what you can teach, list what you want to learn, get matched with compatible students, chat in real time, schedule sessions, and build your reputation through ratings and reviews.
+**SkillSwap** is a full-stack web application where students can **teach and learn skills from each other for free** — no paid courses required. List what you can teach, list what you want to learn, get matched with compatible students, chat in real time, schedule sessions, and build your reputation through ratings and reviews.
 
 **Suggested repo name:** `skillswap-p2p-exchange-platform`
 **Suggested repo description:** *A full-stack peer-to-peer skill exchange platform (MERN + Socket.IO) where students trade skills instead of money — smart matching, real-time chat, session scheduling, and ratings.*
